@@ -1,4 +1,4 @@
-# vinland modpack 1.2.0
+# vinland modpack 1.3.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -44,7 +44,7 @@ Use this page as context when answering questions about the mods on this server.
 | [BetterF3](https://modrinth.com/mod/betterf3) | A cleaner F3 screen. Press F3 + M to pick which lines show. | Players only |
 | [Status Effect Bars Reforged](https://modrinth.com/mod/status-effect-bars-reforged) | A bar under each effect icon that shrinks as the effect runs out. | Players only |
 | [Stylish Effects](https://modrinth.com/mod/stylish-effects) | Smaller effect icons, and your effects show in other menus too. | Players only |
-| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Players only |
+| [Just Enough Items (JEI)](https://modrinth.com/mod/jei) | Look up any recipe | Server and players |
 | [Mouse Tweaks](https://modrinth.com/mod/mouse-tweaks) | Faster item dragging | Players only |
 | [Controlling](https://modrinth.com/mod/controlling) | Search the key bindings | Players only |
 | [Horseman](https://modrinth.com/mod/horseman) | Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim. | Server and players |
@@ -2055,7 +2055,7 @@ Snownee for a small hack for disabling the default JEI inventory status effect h
 &nbsp;
 
 ### Just Enough Items (JEI)
-Quality of life. Players only. https://modrinth.com/mod/jei
+Quality of life. Server and players. https://modrinth.com/mod/jei
 
 *View Items and Recipes*
 

@@ -1,11 +1,11 @@
 name = "vinland"
-version = "1.2.0"
+version = "1.3.0"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "d90c23c58e79a91772817f30c6d17b9f9c25b784063fe2756f50e6afba4a51b8"
+hash = "a83595697c0a5f55126d78de5a2ddb5b250646f01180b15c9097c540aa8db929"
 
 [versions]
 minecraft = "1.21.1"

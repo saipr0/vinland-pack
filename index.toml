@@ -49,6 +49,11 @@ hash = "fdd57898bc0a95edd94cffb22fd9babb3d56a877156c3a2d6887b74404e1b2c7"
 metafile = true
 
 [[files]]
+file = "config/smoothswapping.json"
+hash = "c2d893587511aef47aeb5bf6fb88e70b23c261edb42ccb5dabdd72ba77f6b4c4"
+preserve = true
+
+[[files]]
 file = "config/xaero/minimap/profiles/default.cfg"
 hash = "d089e1ae2f0f5c7a0075f1d1cb2b03784cab911f841b6ef581dd96e031398144"
 preserve = true

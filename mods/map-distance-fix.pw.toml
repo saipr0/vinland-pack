@@ -1,6 +1,6 @@
 name = "Map Distance Fix"
 filename = "mapdistancefix-neoforge-1.1.2+mc1.21-1.21.11.jar"
-side = "client"
+side = "both"
 
 [download]
 url = "https://cdn.modrinth.com/data/51BNNAng/versions/endXjhx0/mapdistancefix-neoforge-1.1.2%2Bmc1.21-1.21.11.jar"

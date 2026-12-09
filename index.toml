@@ -395,7 +395,7 @@ metafile = true
 
 [[files]]
 file = "mods/map-distance-fix.pw.toml"
-hash = "e94c29ae1231d30038156f3a9647dd5e3c692e15e26fd7d2f184fd114cec0642"
+hash = "5784b3d4a4a565b05b73c212a0e9e28d3af02d6daf8de69e2238e48b591b2d1a"
 metafile = true
 
 [[files]]

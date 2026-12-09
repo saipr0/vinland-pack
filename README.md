@@ -1,4 +1,4 @@
-# vinland modpack 1.1.3
+# vinland modpack 1.2.0
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -27,7 +27,7 @@
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
-| [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Players only |
+| [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Server and players |
 | **🎒 Quality of life** | | |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |

@@ -1,4 +1,4 @@
-# vinland modpack 1.1.3
+# vinland modpack 1.2.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -31,7 +31,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
 | [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
 | [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
-| [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Players only |
+| [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Server and players |
 | **🎒 Quality of life** | | |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
@@ -1272,7 +1272,7 @@ The mod sends a chat command to teleport you to specific coordinates, which is _
 (trimmed; full page: https://modrinth.com/mod/xaeros-world-map)
 
 ### Map Distance Fix
-Exploring. Players only. https://modrinth.com/mod/map-distance-fix
+Exploring. Server and players. https://modrinth.com/mod/map-distance-fix
 
 *A simple mod that shows a player indicator instead of a white dot when outside map boundaries.*
 

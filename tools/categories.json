@@ -1,0 +1,153 @@
+{
+  "categories": [
+    {
+      "name": "Creatures",
+      "emoji": "🐉",
+      "mods": {
+        "book-of-dragons": "Find, tame, raise and ride dragons",
+        "critters-and-companions": "Small friendly animals around the world",
+        "mob-heads": "Mobs can drop their heads: 500+ to collect, with note block sounds and an advancement tab."
+      }
+    },
+    {
+      "name": "World",
+      "emoji": "🌍",
+      "mods": {
+        "lithosphere": "Bigger mountains, valleys and coasts",
+        "biomes-o-plenty": "Lots of new biomes",
+        "streams-reflowing": "Streams that run downhill into rivers and lakes",
+        "the-beyond": "A new End with new biomes, mobs and structures",
+        "ancient-remnants": "Hidden monoliths with ancient powers"
+      }
+    },
+    {
+      "name": "Places to find",
+      "emoji": "🏰",
+      "mods": {
+        "yungs-better-dungeons": "Better dungeons",
+        "yungs-better-strongholds": "Better strongholds",
+        "yungs-better-mineshafts": "Better mineshafts",
+        "yungs-better-ocean-monuments": "Better ocean monuments",
+        "yungs-better-desert-temples": "Better desert temples",
+        "yungs-better-jungle-temples": "Better jungle temples",
+        "dungeons-and-taverns": "Taverns, dungeons and other spots",
+        "towns-and-towers": "Better villages, outposts and ships",
+        "explorify": "Small vanilla style structures"
+      }
+    },
+    {
+      "name": "Exploring",
+      "emoji": "📷",
+      "mods": {
+        "exposure": "Film camera: take, develop and print photos",
+        "waystones": "Teleport between waystones you have found",
+        "xaeros-minimap": "Minimap",
+        "xaeros-world-map": "Full world map",
+        "map-distance-fix": "Paper and treasure maps keep your arrow when you're off the map"
+      }
+    },
+    {
+      "name": "Quality of life",
+      "emoji": "🎒",
+      "mods": {
+        "sophisticated-backpacks": "Backpacks you can upgrade",
+        "gravestone-mod": "Your items wait in a grave when you die",
+        "carry-on": "Pick up chests and animals",
+        "rightclickharvest": "Right click crops to harvest and replant",
+        "crops-love-rain": "Crops, saplings, bamboo and sugar cane grow faster when it rains.",
+        "tree-harvester": "Crouch and chop one log to fell the whole tree",
+        "appleskin": "Shows food and hunger values",
+        "jade": "Shows what you are looking at",
+        "betterf3": "A cleaner F3 screen. Press F3 + M to pick which lines show.",
+        "status-effect-bars-reforged": "A bar under each effect icon that shrinks as the effect runs out.",
+        "stylish-effects": "Smaller effect icons, and your effects show in other menus too.",
+        "jei": "Look up any recipe",
+        "mouse-tweaks": "Faster item dragging",
+        "controlling": "Search the key bindings",
+        "horseman": "Better horses: tie them to fences while riding, call yours with a copper horn, and they can swim.",
+        "legacyfreecam": "Detach the camera and look around freely. No flying through blocks or using things from the camera.",
+        "better-modlist": "A nicer Mods screen: hide libraries, see each mod's settings.",
+        "better-advancements": "A full-screen advancements page that's easier to move around.",
+        "pick-up-notifier": "A small list on screen of what you just picked up.",
+        "armor-statues": "Pose and dress armor stands from a simple screen, with ready-made poses.",
+        "better-stats": "A clearer statistics screen with search and filters.",
+        "boat-item-view": "See the item in your hand while rowing a boat.",
+        "easy-shulker-boxes": "Use shulker boxes and ender chests right from your inventory, without placing them.",
+        "just-zoom": "Zoom in with a key, no spyglass needed. Scroll to zoom further.",
+        "cut-through": "Hit mobs through tall grass and flowers without breaking them first.",
+        "cubes-without-borders": "Borderless fullscreen, so you can switch windows without the game minimizing.",
+        "screenshot-viewer": "Browse your screenshots in game.",
+        "curios": "Extra equipment slots: wear your backpack on your back with a chestplate on",
+        "cherished-worlds": "Pin favorite worlds and servers to the top of the list"
+      }
+    },
+    {
+      "name": "Looks and sound",
+      "emoji": "🎨",
+      "mods": {
+        "distanthorizons": "See terrain far past view distance 32",
+        "iris": "Shaders",
+        "sound-physics-remastered": "Real echoes in caves",
+        "ambientsounds": "Nature and cave sounds",
+        "particle-rain": "Nicer rain and snow",
+        "subtle-effects": "Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health.",
+        "cave-dust-rethinking": "Floating white dust in caves.",
+        "fusion-connected-textures": "Glass blocks join into one clean pane, with no lines between them.",
+        "modefite-item-definition-backport": "Lets the Enchantment Glows and Re-covered book texture packs work on this Minecraft version.",
+        "not-enough-animations": "Players visibly eat, drink, hold maps and climb in third person",
+        "3dskinlayers": "Skin details like jackets, hats and hair stand out in 3D",
+        "chat-heads": "Shows each sender's face next to their chat messages"
+      }
+    },
+    {
+      "name": "Performance",
+      "emoji": "⚡",
+      "mods": {
+        "sodium": "More frames per second",
+        "lithium": "Faster game logic",
+        "ferrite-core": "Less memory",
+        "modernfix": "Faster loading, less memory",
+        "entityculling": "Skips mobs you cannot see",
+        "moreculling": "Skips blocks you cannot see",
+        "immediatelyfast": "Faster drawing of the screen",
+        "structure-layout-optimizer": "Faster generation of new land",
+        "clumps": "Merges XP orbs",
+        "chunky": "Pregenerates the world",
+        "spark": "Performance reports",
+        "better-block-entities": "Faster chests, signs, beds and banners, animations kept",
+        "badoptimizations": "Skips work the game repeats for nothing, for a few more FPS"
+      }
+    }
+  ],
+  "libraries": [
+    "architectury-api",
+    "balm",
+    "cloth-config",
+    "collective",
+    "creativecore",
+    "cristel-lib",
+    "fauna-engine",
+    "fragmentum",
+    "geckolib",
+    "glitchcore",
+    "jamlib",
+    "kotlin-for-forge",
+    "lithostitched",
+    "mezzconfig",
+    "resourceful-config",
+    "searchables",
+    "sophisticated-core",
+    "terrablender",
+    "yacl",
+    "yungs-api",
+    "puzzles-lib",
+    "fzzy-config",
+    "paxi",
+    "lib-5555ff",
+    "tcdcommons",
+    "konkrete",
+    "default-options",
+    "respackopts",
+    "libjf"
+  ]
+}

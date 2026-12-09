@@ -1,0 +1,13 @@
+name = "Cave Dust Rethinking"
+filename = "cave_dust_rethinking-3.4.0+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/7pdlDpFR/versions/lPnsGznY/cave_dust_rethinking-3.4.0%2B1.21.1-neoforge.jar"
+hash-format = "sha512"
+hash = "957a8bd2b32aa784460b4f3167fac4565632ae7e17f955c801b9b1bfd70c95bc670214067764156360c25b82897565cccd7dc5a038dfb4669af6a383f81ac6c8"
+
+[update]
+[update.modrinth]
+mod-id = "7pdlDpFR"
+version = "lPnsGznY"

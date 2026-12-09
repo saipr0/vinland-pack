@@ -1,4 +1,4 @@
-# vinland modpack 1.1.0
+# vinland modpack 1.1.1
 
 | Mod | What it does | Installed on |
 |---|---|---|

@@ -6,7 +6,7 @@ hash = "8796b263fa5d6f93f3ed4c8c581a0455bb7ca55fc981bffae8f2ec73db53d317"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "3fefdc88a044bc55673ed9e08dd400787b78f5b8229b59c766154f3324b87ae7"
+hash = "9c00f091d31ef1751b9ed1b9ba98a5d72f9fe4b4dedb58644c48aa859ed65c8b"
 
 [[files]]
 file = "config/paxi/resourcepacks/enchant-icons-countxd.pw.toml"

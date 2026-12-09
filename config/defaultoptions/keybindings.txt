@@ -3,3 +3,4 @@ key_justzoom.keybinds.keybind.open_options:key.keyboard.unknown:
 key_gui.xaero_new_waypoint:key.keyboard.n:
 key_key.bookofdragons.target_lock:key.keyboard.h:
 key_iris.keybind.reload:key.keyboard.unknown:
+key_key.armorhider.toggle_keybind:key.keyboard.unknown:

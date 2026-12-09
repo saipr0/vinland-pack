@@ -97,7 +97,8 @@
         "not-enough-animations": "Players visibly eat, drink, hold maps and climb in third person",
         "3dskinlayers": "Skin details like jackets, hats and hair stand out in 3D",
         "chat-heads": "Shows each sender's face next to their chat messages",
-        "chatanimation": "New chat messages slide in smoothly"
+        "chatanimation": "New chat messages slide in smoothly",
+        "zannaghs-armor-hider": "Hide your armor or make it see-through, slot by slot, so your skin shows; others see it too"
       }
     },
     {
@@ -149,6 +150,7 @@
     "konkrete",
     "default-options",
     "respackopts",
-    "libjf"
+    "libjf",
+    "eunomia"
   ]
 }

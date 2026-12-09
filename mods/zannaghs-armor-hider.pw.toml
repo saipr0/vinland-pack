@@ -1,0 +1,13 @@
+name = "Armor Hider"
+filename = "armor-hider-neoforge-0.15.1+mc-1.21.0-1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/GgG2my3y/versions/Ph112GMv/armor-hider-neoforge-0.15.1%2Bmc-1.21.0-1.jar"
+hash-format = "sha512"
+hash = "b465ffd92d514135ca4376d539e20f58803cdc983af7f3fd85fd00ee9bc2c56d35debca44d425cf705739508765704eba686c878c58086f24725e6023240ac6c"
+
+[update]
+[update.modrinth]
+mod-id = "GgG2my3y"
+version = "Ph112GMv"

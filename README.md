@@ -1,4 +1,4 @@
-# vinland modpack 1.0.2
+# vinland modpack 1.1.0
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -72,6 +72,7 @@
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | New chat messages slide in smoothly | Players only |
+| [Armor Hider](https://modrinth.com/mod/zannaghs-armor-hider) | Hide your armor or make it see-through, slot by slot, so your skin shows; others see it too | Server and players |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -87,4 +88,4 @@
 | [Better Block Entities](https://modrinth.com/mod/better-block-entities) | Faster chests, signs, beds and banners, animations kept | Players only |
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | Skips work the game repeats for nothing, for a few more FPS | Players only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, LibJF, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Respackopts, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, Eunomia, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, LibJF, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Respackopts, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.

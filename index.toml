@@ -240,7 +240,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "7857e325dbb9122e5fcbb0026529c838f6bccb512f8d59c4e1c7caec9c6009b8"
+hash = "2a53305675ed19d31c4cfb445cf93c07488ff50ae35fd572490ed174e2844138"
 metafile = true
 
 [[files]]
@@ -256,6 +256,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
+file = "mods/eunomia.pw.toml"
+hash = "609881b9b709e2ecd82dd7c8ca00d2a249374832d6417be0dbb1c85f6c1f2d32"
 metafile = true
 
 [[files]]
@@ -596,6 +601,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-strongholds.pw.toml"
 hash = "1a33e6d64e88ad59b65d126c6457d582e62724167349ea184eb237435298985e"
+metafile = true
+
+[[files]]
+file = "mods/zannaghs-armor-hider.pw.toml"
+hash = "09ce2a12211b6ca005443bc5eebac24a928164505360c036b037c7f7d025a86c"
 metafile = true
 
 [[files]]

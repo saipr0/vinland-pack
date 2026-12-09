@@ -1,4 +1,4 @@
-# vinland modpack 1.0.2
+# vinland modpack 1.1.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -76,6 +76,7 @@ Use this page as context when answering questions about the mods on this server.
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | New chat messages slide in smoothly | Players only |
+| [Armor Hider](https://modrinth.com/mod/zannaghs-armor-hider) | Hide your armor or make it see-through, slot by slot, so your skin shows; others see it too | Server and players |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -91,7 +92,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Better Block Entities](https://modrinth.com/mod/better-block-entities) | Faster chests, signs, beds and banners, animations kept | Players only |
 | [BadOptimizations](https://modrinth.com/mod/badoptimizations) | Skips work the game repeats for nothing, for a few more FPS | Players only |
 
-Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, LibJF, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Respackopts, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
+Libraries, installed automatically for the mods above: 5555ff-lib, Architectury API, Balm, Cloth Config API, Collective, CreativeCore, Cristel Lib, Default Options, Eunomia, FAUNA Engine, Fragmentum, Fzzy Config, Geckolib, GlitchCore, JamLib, Konkrete, Kotlin for Forge, LibJF, Lithostitched, MezzConfig, Paxi, Puzzles Lib, Resourceful Config, Respackopts, Searchables, Sophisticated Core, TCDCommons API, TerraBlender, YetAnotherConfigLib (YACL), YUNG's API.
 
 ## Mod details
 
@@ -3818,6 +3819,57 @@ Looks and sound. Players only. https://modrinth.com/mod/chatanimation
 * Configuring the mod on Fabric is possible with Mod Menu.
 
 Check out my other mod: Smooth Gui
+
+### Armor Hider
+Looks and sound. Server and players. https://modrinth.com/mod/zannaghs-armor-hider
+
+*Hide or adjust the transparency of armor, glint, and offhand items - with full multiplayer sync.*
+
+#### Armor Hider
+
+A no-dependency mod to the transparency or fully hide armor and equipment with multiplayer support, without any dependencies - supporting a wide range of game versions and available for Fabric, Quilt and NeoForge with a custom built UI that makes it feel like as if it would have been shipped with the game.
+
+#### Features
+Armor Hider features a big selection of customization options to have your player model drawn up to your liking. Additionally, all settings are synchronized in multiplayer and many of them can be adjusted via administration. For more details on the features and how to configure them, follow the links in the list below.
+
+* Per-slot opacity sliders for helmet, chestplate, leggings, boots and offhand
+* Enchantment glint control to selectively hide the glint on any slot
+* Combat detection lets you automatically show armor when in combat
+* Visibility settings let you choose whether your armor should be drawn when you've used an invisibility potion
+* Full multiplayer sync so other players see your settings when the server has the mod
+* Resource pack compatibility for armor non-EMF or EMF armor models, with the option to use vanilla's armor in combat
+* Works client-side only too without server mod required
+* Live in-game preview of your changes
+* Keybindings to quickly toggle Armor Hider or open the settings screen
+* Presets to store your favorite configurations - including quick-loading by a keybind you can define yourself
+* Individual item configurations provide more freedom if you're using custom items and want them handled by Armor Hider or not
+* Adjustable player-configs allow you to choose (if the server allows) how other players are drawn - both generically applied or on a per-player basis
+* Admin controls for server operators
+* Adjustable behavior for compatible mods, see the full compatibility list at compatibilities
+
+#### Compatibility
+
+Armor Hider has explicit compatibility with major mods focused around visuals, like Essential, Elytra Trims, Female Gender Mod, GeckoLib, Accessories/Trinkets/Curios, Wavey Capes, Iris, EMF and many more. 
+
+Armor drawn through Fabric API's `ArmorRenderer` is covered as well, so any Fabric mod that registers a custom armor renderer with it (for example Nycto) is hidden and faded like vanilla armor without needing its own compatibility.
+
+For detailed information on which compatibilities are built-in and what each compatibility does, check out the Wiki. As a developer you can use Armor Hider's API and API-only mode to re-use its capabilities to hide/fade equipment - check out the docs.
+
+*If you're using a mod, datapack or plugin not yet supported, please open an issue on GitHub to let me know or drop a message on the Discord Server.*
+
+I track issues and requests via GitHub and do my best to close out any bugs timely. If you don't have an account, feel free to join the Discord server and let me know there.
+
+If you like my work and would like to support me, you can do so here:
+
+---
+
+#### Community
+
+Join the Discord server for support, discussion, and feature requests.
+
+#### Issues and Feature Requests
+
+As mentioned before, feel free to create an issue on the GitHub repository or reach out on Discord to make me aware of problems or ideas that could make this mod better.
 
 ### Sodium
 Performance. Players only. https://modrinth.com/mod/sodium

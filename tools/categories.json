@@ -96,7 +96,8 @@
         "modefite-item-definition-backport": "Lets the Enchantment Glows and Re-covered book texture packs work on this Minecraft version.",
         "not-enough-animations": "Players visibly eat, drink, hold maps and climb in third person",
         "3dskinlayers": "Skin details like jackets, hats and hair stand out in 3D",
-        "chat-heads": "Shows each sender's face next to their chat messages"
+        "chat-heads": "Shows each sender's face next to their chat messages",
+        "chatanimation": "New chat messages slide in smoothly"
       }
     },
     {

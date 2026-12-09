@@ -1,4 +1,4 @@
-# vinland modpack 1.0.0
+# vinland modpack 1.0.1
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -75,6 +75,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | Players visibly eat, drink, hold maps and climb in third person | Players only |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
+| [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | New chat messages slide in smoothly | Players only |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |
@@ -3804,6 +3805,19 @@ Cloth Config (and Mod Menu for Fabric) is needed to access the settings, but the
 **Note**: The default settings might not work on some servers. In this case try using the "Heuristic only" sender detection mode. Note that this might put wrong chat heads on some messages.
 
 **Note**: Incompatible with newer versions of OptiFine (~1.20.1), use Sodium and co instead.
+
+### Chat Animation [Smooth Chat]
+Looks and sound. Players only. https://modrinth.com/mod/chatanimation
+
+*Makes chat messages appear with a smooth animation.*
+
+#### ✨ Chat Animation
+
+* Improves chat visuals by adding smooth animations.
+* Optionally removes the message indicator line to the left of messages.
+* Configuring the mod on Fabric is possible with Mod Menu.
+
+Check out my other mod: Smooth Gui
 
 ### Sodium
 Performance. Players only. https://modrinth.com/mod/sodium

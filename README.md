@@ -1,4 +1,4 @@
-# vinland modpack 1.0.0
+# vinland modpack 1.0.1
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -71,6 +71,7 @@
 | [Not Enough Animations](https://modrinth.com/mod/not-enough-animations) | Players visibly eat, drink, hold maps and climb in third person | Players only |
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
+| [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | New chat messages slide in smoothly | Players only |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
 | [Lithium](https://modrinth.com/mod/lithium) | Faster game logic | Server and players |

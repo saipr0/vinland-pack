@@ -1,4 +1,4 @@
-# vinland modpack 1.1.1
+# vinland modpack 1.1.2
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -72,6 +72,7 @@
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | New chat messages slide in smoothly | Players only |
+| [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | Items slide between slots in inventories instead of jumping | Players only |
 | [Armor Hider](https://modrinth.com/mod/zannaghs-armor-hider) | Hide your armor or make it see-through, slot by slot, so your skin shows; others see it too | Server and players |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |

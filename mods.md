@@ -1,4 +1,4 @@
-# vinland modpack 1.1.1
+# vinland modpack 1.1.2
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -76,6 +76,7 @@ Use this page as context when answering questions about the mods on this server.
 | [3D Skin Layers](https://modrinth.com/mod/3dskinlayers) | Skin details like jackets, hats and hair stand out in 3D | Players only |
 | [Chat Heads](https://modrinth.com/mod/chat-heads) | Shows each sender's face next to their chat messages | Players only |
 | [Chat Animation [Smooth Chat]](https://modrinth.com/mod/chatanimation) | New chat messages slide in smoothly | Players only |
+| [Smooth Swapping](https://modrinth.com/mod/smooth-swapping) | Items slide between slots in inventories instead of jumping | Players only |
 | [Armor Hider](https://modrinth.com/mod/zannaghs-armor-hider) | Hide your armor or make it see-through, slot by slot, so your skin shows; others see it too | Server and players |
 | **⚡ Performance** | | |
 | [Sodium](https://modrinth.com/mod/sodium) | More frames per second | Players only |
@@ -3819,6 +3820,45 @@ Looks and sound. Players only. https://modrinth.com/mod/chatanimation
 * Configuring the mod on Fabric is possible with Mod Menu.
 
 Check out my other mod: Smooth Gui
+
+### Smooth Swapping
+Looks and sound. Players only. https://modrinth.com/mod/smooth-swapping
+
+*Moves items smoothly in inventories*
+
+Smooth Swapping
+
+About
+
+Smooth Swapping is a client side mod that animates item movement inside of inventories.
+
+- It is avaible for Fabric and Forge (since Minecraft version 1.19.4)
+
+- Eventhough it is written using Architectury it does **not** need the Archtectury API, neither for Forge or Fabric
+
+- If you use the Fabric version you need the Fabric API and you will need ModMenu to able to access the settings menu
+
+---
+
+Smooth Item animation inside an inventory
+
+---
+
+Smooth Swapping settings menu
+
+- Toogle button to activate and deactivate the mod
+
+- Slider to adjust the animation speed
+
+- Graph to change the animation curve
+
+  - Right click with your mouse on an empty space to create a new curve point
+
+  - Left click and drag a point to move it. The first and last point can't be moved though
+
+  - Right click on a point to delete it
+
+- Small inventory to test your animation
 
 ### Armor Hider
 Looks and sound. Server and players. https://modrinth.com/mod/zannaghs-armor-hider

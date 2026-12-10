@@ -1,4 +1,4 @@
-# vinland modpack 1.3.0
+# vinland modpack 1.4.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 

@@ -400,7 +400,7 @@ metafile = true
 
 [[files]]
 file = "mods/mezzconfig.pw.toml"
-hash = "56afcee8cca687eac04c762fb3ed3b751d0532913f37bcede04a2e6a9ff0d44a"
+hash = "f1fecbcbee6806a14efb3bd38ccf10166b48004967fbe72b6c31224e5e9fc5ea"
 metafile = true
 
 [[files]]

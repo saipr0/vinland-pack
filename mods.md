@@ -1,4 +1,4 @@
-# vinland modpack 1.4.0
+# vinland modpack 1.5.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -29,8 +29,8 @@ Use this page as context when answering questions about the mods on this server.
 | **📷 Exploring** | | |
 | [Exposure](https://modrinth.com/mod/exposure) | Film camera: take, develop and print photos | Server and players |
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
-| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Players only |
-| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Players only |
+| [Xaero's Minimap](https://modrinth.com/mod/xaeros-minimap) | Minimap | Server and players |
+| [Xaero's World Map](https://modrinth.com/mod/xaeros-world-map) | Full world map | Server and players |
 | [Map Distance Fix](https://modrinth.com/mod/map-distance-fix) | Paper and treasure maps keep your arrow when you're off the map | Server and players |
 | **🎒 Quality of life** | | |
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
@@ -1158,7 +1158,7 @@ Mod Showcase by Krzair
 The Return Scroll and Warp Stone item icons included are by @JoeCreates and were publicly released under the CC-BY-SA 3.0 license here.
 
 ### Xaero's Minimap
-Exploring. Players only. https://modrinth.com/mod/xaeros-minimap
+Exploring. Server and players. https://modrinth.com/mod/xaeros-minimap
 
 *Displays a map of the nearby world terrain, players, mobs, entities in the corner of your screen. Lets you create waypoints which help you find the locations you've marked.*
 
@@ -1212,7 +1212,7 @@ Current biome name&nbsp;under the minimap. Disabled by default and needs to be e
 (trimmed; full page: https://modrinth.com/mod/xaeros-minimap)
 
 ### Xaero's World Map
-Exploring. Players only. https://modrinth.com/mod/xaeros-world-map
+Exploring. Server and players. https://modrinth.com/mod/xaeros-world-map
 
 *Adds a full screen world map which shows you what you have explored in the world. Works great together with Xaero's Minimap.*
 

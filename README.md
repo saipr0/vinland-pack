@@ -1,4 +1,4 @@
-# vinland modpack 1.5.0
+# vinland modpack 1.5.1
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -19,7 +19,7 @@
 | [YUNG's Better Ocean Monuments](https://modrinth.com/mod/yungs-better-ocean-monuments) | Better ocean monuments | Server only |
 | [YUNG's Better Desert Temples](https://modrinth.com/mod/yungs-better-desert-temples) | Better desert temples | Server only |
 | [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples) | Better jungle temples | Server only |
-| [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Taverns, dungeons and other spots | Server only |
+| [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Taverns, dungeons and other spots | Server and players |
 | [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | Better villages, outposts and ships | Server only |
 | [Explorify](https://modrinth.com/mod/explorify) | Small vanilla style structures | Server only |
 | **📷 Exploring** | | |

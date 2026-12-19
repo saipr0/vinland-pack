@@ -1,4 +1,4 @@
-# vinland modpack 1.5.1
+# vinland modpack 1.6.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -36,6 +36,9 @@ Use this page as context when answering questions about the mods on this server.
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
 | [Carry On](https://modrinth.com/mod/carry-on) | Pick up chests and animals | Server and players |
+| [Easy Anvils](https://modrinth.com/mod/easy-anvils) | No "Too Expensive!", repairs don't get pricier each time, and items stay in the anvil | Server and players |
+| [Easy Magic](https://modrinth.com/mod/easy-magic) | Items stay in the enchanting table, cheap re-rolls, and see every enchantment before you pick | Server and players |
+| [Grind enchantments](https://modrinth.com/mod/grind-enchantments) | Move enchantments from an item onto a book with a grindstone | Server and players |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
 | [Crops Love Rain](https://modrinth.com/mod/crops-love-rain) | Crops, saplings, bamboo and sugar cane grow faster when it rains. | Server only |
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
@@ -68,6 +71,7 @@ Use this page as context when answering questions about the mods on this server.
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | Real echoes in caves | Players only |
 | [AmbientSounds](https://modrinth.com/mod/ambientsounds) | Nature and cave sounds | Players only |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | Nicer rain and snow | Players only |
+| [Weather Glass](https://www.curseforge.com/projects/1757481) | Raindrops, frost and sand on windows when the weather changes | Players only |
 | [Subtle Effects](https://modrinth.com/mod/subtle-effects) | Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health. | Server and players |
 | [Cave Dust Rethinking](https://modrinth.com/mod/cave-dust-rethinking) | Floating white dust in caves. | Players only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | Glass blocks join into one clean pane, with no lines between them. | Players only |
@@ -1628,6 +1632,145 @@ Carry On is a simple mod that improves game interaction by allowing players to p
 - Carry On provides a powerful config file, wiki here
 - Specific blocks or entire mods can be blacklisted
 - An option to carry standard blocks (e.g., Dirt) can be enabled (Default = Off)
+
+### Easy Anvils
+Quality of life. Server and players. https://modrinth.com/mod/easy-anvils
+
+*Overhauled anvils with stored items, fairer costs, and no more frustrating repair penalties.*
+
+&emsp;&emsp;&emsp;&emsp;&emsp;
+
+Easy Anvils makes anvils more convenient, less frustrating, and far more practical to use. 🔨 Items stay inside the interface when you close it, while the contents are rendered directly on the block for a more immersive experience.
+The mod also reworks several vanilla anvil mechanics that can make repairing and upgrading gear unnecessarily tedious. Prior work penalties become much less restrictive, repair costs stay reasonable for longer, and several common actions are made more affordable. ✨
+From repairing damaged anvils to free renaming and formatting support, this mod delivers a collection of quality-of-life improvements that make anvils feel better throughout the entire game.
+
+🔨 Persistent Anvils: Items remain inside the anvil after closing the interface instead of popping back into your inventory.
+👀 Visible Contents: Items placed in an anvil are rendered directly on the block in the world.
+📉 Reduced Prior Work Penalties: Repairing and renaming no longer suffer from rapidly escalating prior work costs.
+✨ More Affordable Enchanting: Enchanted book application costs are reduced and expensive operations are far less restrictive.
+🏷️ Free Renaming: Renaming items can be performed without spending experience levels.
+🎨 Formatting Support: Item names support formatting codes for custom colors and text styles.
+🛠️ Repair Damaged Anvils: Use iron blocks to restore anvils and extend their lifespan.
+💪 More Durable Anvils: Anvils are less likely to become damaged or break during use.
+⚙️ Highly Configurable: Fine tune repair costs, prior work penalties, durability, and many other mechanics.
+
+⏩ INSTALLATION REQUIRED ON CLIENT &amp; REQUIRED ON SERVER
+⏩ REQUIRES PUZZLES LIB TO BE INSTALLED (FABRIC &amp; NEOFORGE)
+⏩ REQUIRES FABRIC API TO BE INSTALLED (FABRIC)
+⏩ REQUIRES FORGE CONFIG API PORT TO BE INSTALLED (FABRIC)
+
+If available for a mod, configuration is possible directly from in-game using the mod menu (requires Mod Menu by Prospector to be installed on Fabric).
+For manual configuration using an external text editor all files are found at .minecraft/config, named as MOD_ID-client.toml, MOD_ID-common.toml, or MOD_ID-server.toml, depending on the type of config. Not all types might exist for a mod, if any at all.
+
+🌟 Thanks to tfarecnim and their Anvil Tweaks, and Anvil Repair mods, which this mod is largely based upon.
+🌟 Thanks to elhertz for suggesting the anvil max enchantment level fix.
+🌟 Thanks to Illios42 for suggesting the feature for allowing text to be stylized using Minecraft's formatting codes in the anvil and name tag interface.
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+© 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
+
+### Easy Magic
+Quality of life. Server and players. https://modrinth.com/mod/easy-magic
+
+*Enchanting tables as they always should have been! Items stay after closing, and easy re-rolls.*
+
+&emsp;&emsp;&emsp;&emsp;&emsp;
+
+Easy Magic makes it so that items stay in an enchanting table after you close the interface. The items are also rendered floating around the table block. Additionally the enchanting interface includes a button for rerolling the currently offered enchantments for a very low cost.
+
+Leave both lapis and your to-be-enchanted item simply in the enchanting interface: It'll be beautifully rendered floating around the block!
+Reroll currently offered enchantments for the cost of just a bit of lapis and a few experience points (not levels!).
+Choose how many enchantments you will receive on an item should be preview in the enchanting interface. By default this remains at one.
+Blocks between a bookshelf and an enchanting table are no longer forced to be air, anything without a collision box will work now such a torches or tall grass.
+The number of bookshelves required for a maximum level enchantments is configurable down from 15.
+Simply break and replace your enchanting table after adding this mod to an existing world!
+Disable the reroll button in the config if it conflicts with your resource pack. All functionality will remain regardless!
+Not compatible with Apotheosis and the matrix enchanter from Quark.
+
+⏩ INSTALLATION REQUIRED ON CLIENT &amp; REQUIRED ON SERVER
+⏩ REQUIRES PUZZLES LIB TO BE INSTALLED (FABRIC &amp; NEOFORGE)
+⏩ REQUIRES FABRIC API TO BE INSTALLED (FABRIC)
+⏩ REQUIRES FORGE CONFIG API PORT TO BE INSTALLED (FABRIC)
+
+If available for a mod, configuration is possible directly from in-game using the mod menu (requires Mod Menu by Prospector to be installed on Fabric).
+For manual configuration using an external text editor all files are found at .minecraft/config, named as MOD_ID-client.toml, MOD_ID-common.toml, or MOD_ID-server.toml, depending on the type of config. Not all types might exist for a mod, if any at all.
+
+🌟 Thanks to csb987 for the idea of storing items in the enchantment table from their Lapis Stays in the Enchanting Table  mod.
+🌟 Thanks to Vazkii for the floating inventory contents rendering code taken from the runic alter renderer in their Botania mod.
+🌟 Thanks to Draylar for the idea of locking enchantment rerolls behind a certain cost from their Reroll mod.
+🌟 Thanks to JohnSmith_474 for inspiring the design of the reroll button from their awesome Enchanting Overhauled mod.
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+&nbsp;
+&nbsp;
+&nbsp;
+
+&emsp;&emsp;
+
+© 2026 @heyitsfuzs. All rights reserved. This page was last edited on 11 September 2026, at 06:44 (UTC).
+
+### Grind enchantments
+Quality of life. Server and players. https://modrinth.com/mod/grind-enchantments
+
+*Disenchant and transfer enchantments using a grindstone.*
+
+Grind enchantments adds a few new features to the grindstone.
+
+#### Disenchant to book
+You can put an enchanted item and a book into the grindstone, and you will get the enchantments onto the book (and your unenchanted item back).
+
+#### Move enchantments between books
+If you put an enchanted book into the top slot and an empty (or also already enchanted) book into the bottom slot of the grindstone, the enchantment at the top of the first book will be put onto the other book. 
+
+This is useful if you have a book that has enchantments for different types of items (for example, a book with Efficiency and Protection), so you can separate them.
+
+Supports Tax free levels.
+
+This mod is for Fabric. A port to Forge is not planned.
 
 ### RightClickHarvest
 Quality of life. Server only. https://modrinth.com/mod/rightclickharvest
@@ -3393,10 +3536,6 @@ Mod compatibility notes
     Eureka helms sometimes breaks random number generation, causing incorrectly placed effects in some scenarios.
     ¯\_(ツ)_/¯
 
-    Sable
-    Particles get stuck to physics objects
-    I'll fix it at some point
-
 Please check for or submit an issue if you run into other problems!
 
 #### Resource pack support
@@ -3410,6 +3549,13 @@ Particle effects can use any texture provided in the particles folder in your pa
 
 You can create or edit particles with the in-game menu, and copy-paste the `particles.json` from 
 `config/particlerain` into your resource pack once you're done!
+
+### Weather Glass
+Looks and sound. Players only. https://www.curseforge.com/projects/1757481
+
+*Raindrops, frost and sand on windows when the weather changes*
+
+Hosted on CurseForge: https://www.curseforge.com/projects/1757481
 
 ### Subtle Effects
 Looks and sound. Server and players. https://modrinth.com/mod/subtle-effects

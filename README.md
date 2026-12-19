@@ -1,4 +1,4 @@
-# vinland modpack 1.5.1
+# vinland modpack 1.6.0
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -32,6 +32,9 @@
 | [Sophisticated Backpacks](https://modrinth.com/mod/sophisticated-backpacks) | Backpacks you can upgrade | Server and players |
 | [GraveStone Mod](https://modrinth.com/mod/gravestone-mod) | Your items wait in a grave when you die | Server and players |
 | [Carry On](https://modrinth.com/mod/carry-on) | Pick up chests and animals | Server and players |
+| [Easy Anvils](https://modrinth.com/mod/easy-anvils) | No "Too Expensive!", repairs don't get pricier each time, and items stay in the anvil | Server and players |
+| [Easy Magic](https://modrinth.com/mod/easy-magic) | Items stay in the enchanting table, cheap re-rolls, and see every enchantment before you pick | Server and players |
+| [Grind enchantments](https://modrinth.com/mod/grind-enchantments) | Move enchantments from an item onto a book with a grindstone | Server and players |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
 | [Crops Love Rain](https://modrinth.com/mod/crops-love-rain) | Crops, saplings, bamboo and sugar cane grow faster when it rains. | Server only |
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
@@ -64,6 +67,7 @@
 | [Sound Physics Remastered](https://modrinth.com/mod/sound-physics-remastered) | Real echoes in caves | Players only |
 | [AmbientSounds](https://modrinth.com/mod/ambientsounds) | Nature and cave sounds | Players only |
 | [Particle Rain](https://modrinth.com/mod/particle-rain) | Nicer rain and snow | Players only |
+| [Weather Glass](https://www.curseforge.com/projects/1757481) | Raindrops, frost and sand on windows when the weather changes | Players only |
 | [Subtle Effects](https://modrinth.com/mod/subtle-effects) | Lots of small particles and sounds: sparks from fire, dust when running, a heartbeat when low on health. | Server and players |
 | [Cave Dust Rethinking](https://modrinth.com/mod/cave-dust-rethinking) | Floating white dust in caves. | Players only |
 | [Fusion (Connected Textures)](https://modrinth.com/mod/fusion-connected-textures) | Glass blocks join into one clean pane, with no lines between them. | Players only |

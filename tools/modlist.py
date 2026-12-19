@@ -1,4 +1,4 @@
-"""Rebuild README.md (mod table) and mods.md (table plus every mod's Modrinth description, for AI chatbots) from the pack.
+"""Rebuild README.md (mod table) and mods.md (table plus every mod's Modrinth description, for AI chatbots; CurseForge mods get a link instead) from the pack.
 
 Run from the repo root after adding or removing mods: python3 tools/modlist.py
 A new mod shows up under "Not sorted yet" until it gets a category and a short line in tools/categories.json.
@@ -21,15 +21,20 @@ cats = json.load(open(os.path.join(ROOT, "tools", "categories.json")))
 mods = {}
 for path in glob.glob(os.path.join(ROOT, "mods", "*.pw.toml")):
     t = tomllib.load(open(path, "rb"))
-    mods[os.path.basename(path)[: -len(".pw.toml")]] = {"side": t["side"], "id": t["update"]["modrinth"]["mod-id"]}
+    slug, update = os.path.basename(path)[: -len(".pw.toml")], t["update"]
+    if "modrinth" in update:
+        mods[slug] = {"side": t["side"], "id": update["modrinth"]["mod-id"]}
+    else:
+        cf = f"https://www.curseforge.com/projects/{update['curseforge']['project-id']}"
+        mods[slug] = {"side": t["side"], "title": t["name"], "summary": "", "body": f"Hosted on CurseForge: {cf}", "url": cf}
 
-ids = json.dumps([m["id"] for m in mods.values()])
+ids = json.dumps([m["id"] for m in mods.values() if "id" in m])
 req = urllib.request.Request(
     "https://api.modrinth.com/v2/projects?ids=" + urllib.parse.quote(ids),
     headers={"User-Agent": f"{pack['name']}-pack-modlist"},
 )
 projects = {p["id"]: p for p in json.load(urllib.request.urlopen(req))}
-for m in mods.values():
+for m in (m for m in mods.values() if "id" in m):
     p = projects[m["id"]]
     m["title"], m["summary"], m["body"], m["url"] = p["title"], p["description"], p["body"], f"https://modrinth.com/mod/{p['slug']}"
 
@@ -70,12 +75,12 @@ details = header + [
     "",
 ] + table + ["", "## Mod details", ""]
 for _, name, ms in groups:
-    for s, _ in ms:
+    for s, desc in ms:
         m = mods[s]
         body = clean(m["body"])
         if len(body) > 8000:
             body = body[:8000].rsplit("\n", 1)[0] + f"\n\n(trimmed; full page: {m['url']})"
-        details += [f"### {m['title']}", f"{name}. {WHERE[m['side']]}. {m['url']}", "", f"*{m['summary']}*", "", body, ""]
+        details += [f"### {m['title']}", f"{name}. {WHERE[m['side']]}. {m['url']}", "", f"*{m['summary'] or desc}*", "", body, ""]
 open(os.path.join(ROOT, "mods.md"), "w").write("\n".join(details) + "\n")
 
 print(f"{len(mods)} mods, {len(unsorted)} not sorted yet")

@@ -9,6 +9,38 @@ file = "config/defaultoptions/keybindings.txt"
 hash = "9c00f091d31ef1751b9ed1b9ba98a5d72f9fe4b4dedb58644c48aa859ed65c8b"
 
 [[files]]
+file = "config/paxi/datapack_load_order.json"
+hash = "b626c5ebae082a820f74299a37716bf165417d5a40c13665d672c1cb709b5c41"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/data/minecraft/worldgen/structure/village_taiga.json"
+hash = "74d4da3cc770d99a5edf0f95dc4f747e46a09dd763a6aadb503d0190cf3761e1"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/data/minecraft/worldgen/template_pool/village/desert/houses.json"
+hash = "fb3a3272a8f8f6034a0ce4a01506904a29a0e57f617524d93f40ae7ca651d0f2"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/data/minecraft/worldgen/template_pool/village/plains/houses.json"
+hash = "7d4c08418f5c40f7761158120195705638b8199c4fe90435af1daf1d49c451ce"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/data/minecraft/worldgen/template_pool/village/savanna/houses.json"
+hash = "f901b0833460add1168edbee3695ac9a8ef820faf37dbfb211e8a71cc1641e16"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/data/minecraft/worldgen/template_pool/village/snowy/houses.json"
+hash = "7fbb81fea29ab09e5a731a0120e6a339d855b82c92b764482f0664298a8ddc83"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/data/minecraft/worldgen/template_pool/village/taiga/houses.json"
+hash = "90c4bd9ba7d038f2cb4899f697edb6b0cdf61fd4329d099a1125b064ce2dbf6e"
+
+[[files]]
+file = "config/paxi/datapacks/village-fixes/pack.mcmeta"
+hash = "dc2a64ba0c4179239d27bdc9590a1c4fc12b66535c273801ece93b5a056070b1"
+
+[[files]]
 file = "config/paxi/resourcepacks/enchant-icons-countxd.pw.toml"
 hash = "bb2b6a511327bc8782c7c12c6be81c11fa3fcb7fa4fd10d4093a5170862e1ad5"
 metafile = true
@@ -108,6 +140,11 @@ hash = "d6c17b9756d8b9491b1813a3a999f78918e268809f904e4739719a7eed82719b"
 metafile = true
 
 [[files]]
+file = "mods/ati-structures-fabricforge.pw.toml"
+hash = "489f70d4d99d9746b3fe825560175a809e6aa016422a4140bc31fac9b2101bfc"
+metafile = true
+
+[[files]]
 file = "mods/badoptimizations.pw.toml"
 hash = "039e611740e4495025891315da7e89779e5aee9243591a6b06e2c02b36075abf"
 metafile = true
@@ -115,6 +152,11 @@ metafile = true
 [[files]]
 file = "mods/balm.pw.toml"
 hash = "a680f13dea4ffe89f04607877ea30ed670097500ca16ecbfaa72af8b4f547ea7"
+metafile = true
+
+[[files]]
+file = "mods/beezz-craft-extended.pw.toml"
+hash = "9979507e053a4e42858e2a6a41503aaadddf995afbd7e090e81a170639995951"
 metafile = true
 
 [[files]]
@@ -199,7 +241,7 @@ metafile = true
 
 [[files]]
 file = "mods/collective.pw.toml"
-hash = "1860d795273f5878cfd2f80b3bd1214b82aa538fb1dea125992181be010cd5fd"
+hash = "3b4ee8f035f0ec03c45d2a552e959f0387d5c14b95c2419de82fbba77ee9816a"
 metafile = true
 
 [[files]]
@@ -275,6 +317,26 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "2245e143a7f25789d22a1807aeb0b240aba3bf542fe280d5759de9c49c48c564"
+metafile = true
+
+[[files]]
+file = "mods/epic-structures-dungeons.pw.toml"
+hash = "d17fe6c96f7106a5d66abfa849cb134c28e844e72783616bf46d9c0506ed30db"
+metafile = true
+
+[[files]]
+file = "mods/epic-structures-igloo.pw.toml"
+hash = "8b59e63b947a668ab8afeb3507614d0b49aa18a54ac74af0883bd148241a3c63"
+metafile = true
+
+[[files]]
+file = "mods/epic-structures-jungle-temples.pw.toml"
+hash = "83fd8f236313f0fc1ccefd3185dfa24824e0901e0c9b1f3f9afd695701f4aeda"
+metafile = true
+
+[[files]]
+file = "mods/epic-structures-witch-huts.pw.toml"
+hash = "e443f28505199d87df8201e7bc2416714dfb5253a13e63c85df5a550f8bfc4d1"
 metafile = true
 
 [[files]]
@@ -459,12 +521,17 @@ metafile = true
 
 [[files]]
 file = "mods/paxi.pw.toml"
-hash = "1e589f61aea8c5865ddbce82bc04e6172dff1b9f5bd2a261a358ed946d3f1835"
+hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
 metafile = true
 
 [[files]]
 file = "mods/pick-up-notifier.pw.toml"
 hash = "a1b19740a94f43405c4a9d303e9313911b3d12e48958699bfeaed3dafc57a24f"
+metafile = true
+
+[[files]]
+file = "mods/potion-combiner.pw.toml"
+hash = "995741e1d197c985b005c356d5cd0d9f9582cdafda65296f024431e9bf29e6bd"
 metafile = true
 
 [[files]]
@@ -495,6 +562,11 @@ metafile = true
 [[files]]
 file = "mods/searchables.pw.toml"
 hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
+metafile = true
+
+[[files]]
+file = "mods/seaworthy-boats.pw.toml"
+hash = "5e6c7af35d36c550d6f201f30a4661a844f973985b76cd8ca2f7317aac5dd148"
 metafile = true
 
 [[files]]
@@ -553,6 +625,11 @@ hash = "abea1aaa824128a43a6c6769e0e006e1fad8ac3b2073a5490f932d9cabe36178"
 metafile = true
 
 [[files]]
+file = "mods/tax-village-architect.pw.toml"
+hash = "d5f1bb580fffe5bcced377cc08886828f8bebe643f4af1634163bfd8106bb76a"
+metafile = true
+
+[[files]]
 file = "mods/tcdcommons.pw.toml"
 hash = "a78e26cce4d58e73de9d60e96af1090cc2292cfbd26bde769299b8d6e9c8ee09"
 metafile = true
@@ -574,7 +651,12 @@ metafile = true
 
 [[files]]
 file = "mods/tree-harvester.pw.toml"
-hash = "97a8c5685f86d95c5c67ff282757f00dfd5654ebf0d1d5fb44bbee791114abd7"
+hash = "00bd59fd1aa8654cd682f577a29d5ee14b8d80f3e3a1c93aa420b5c3573d767a"
+metafile = true
+
+[[files]]
+file = "mods/village-architect-modded-biomes.pw.toml"
+hash = "b5fc1fc599b7b7ff0e69dc2e753bb952a3b688a4acd6495d35656fbe38aed1a6"
 metafile = true
 
 [[files]]

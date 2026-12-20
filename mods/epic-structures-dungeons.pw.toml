@@ -1,0 +1,13 @@
+name = "Epic Structures: Dungeons"
+filename = "epic-structures-dungeons-1.2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/t0YT91nL/versions/rOO1d5v3/epic-structures-dungeons-1.2.9.jar"
+hash-format = "sha512"
+hash = "8ecb5d6ec45d4b4e9b15fc232c027c4bdd8ff8b232528f9b4052f1957c1fee892e10256a4bf565e4f060395637de4538231f43aa3a50b681c6b982a4681d8ff4"
+
+[update]
+[update.modrinth]
+mod-id = "t0YT91nL"
+version = "rOO1d5v3"

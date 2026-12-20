@@ -1,4 +1,4 @@
-# vinland modpack 1.6.0
+# vinland modpack 1.7.0
 
 Minecraft 1.21.1 with NeoForge 21.1.268.
 
@@ -25,7 +25,14 @@ Use this page as context when answering questions about the mods on this server.
 | [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples) | Better jungle temples | Server only |
 | [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Taverns, dungeons and other spots | Server and players |
 | [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | Better villages, outposts and ships | Server only |
+| [Tax' Village Architect](https://www.curseforge.com/projects/914001) | Bigger vanilla villages with multi-story houses, a cherry grove village and new outposts | Server and players |
+| [Village Architect: Modded Biomes](https://www.curseforge.com/projects/1819568) | Lets Tax' villages keep spawning in modded biomes | Server and players |
 | [Explorify](https://modrinth.com/mod/explorify) | Small vanilla style structures | Server only |
+| [ATi Structures](https://modrinth.com/mod/ati-structures-fabricforge) | 56 castles, keeps, towers, ruins and dungeons, with richer loot and themed mobs | Server and players |
+| [Epic Structures: Dungeons](https://modrinth.com/mod/epic-structures-dungeons) | Plains, sand and ice dungeons in three sizes, and obelisks | Server and players |
+| [Epic Structures: Jungle Temples](https://modrinth.com/mod/epic-structures-jungle-temples) | Big rare jungle temples and temple ruins | Server and players |
+| [Epic Structures: Witch Huts](https://modrinth.com/mod/epic-structures-witch-huts) | Nicer witch huts in swamps | Server and players |
+| [Epic Structures: Igloo](https://modrinth.com/mod/epic-structures-igloo) | Cozy igloos, the large ones with a room underground | Server and players |
 | **📷 Exploring** | | |
 | [Exposure](https://modrinth.com/mod/exposure) | Film camera: take, develop and print photos | Server and players |
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
@@ -39,6 +46,9 @@ Use this page as context when answering questions about the mods on this server.
 | [Easy Anvils](https://modrinth.com/mod/easy-anvils) | No "Too Expensive!", repairs don't get pricier each time, and items stay in the anvil | Server and players |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | Items stay in the enchanting table, cheap re-rolls, and see every enchantment before you pick | Server and players |
 | [Grind enchantments](https://modrinth.com/mod/grind-enchantments) | Move enchantments from an item onto a book with a grindstone | Server and players |
+| [Potion Combiner](https://modrinth.com/mod/potion-combiner) | A table that mixes up to three potions into one bottle with all their effects | Server and players |
+| [Seaworthy Boats](https://modrinth.com/mod/seaworthy-boats) | Boats get health, and a shipyard block repairs them and reinforces them from copper to netherite for more speed and armour | Server and players |
+| [Beezz Craft (Extended)](https://www.curseforge.com/projects/1817202) | Crafting wheel: hover an item to see what it makes, and queue crafts until you have the items | Server and players |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
 | [Crops Love Rain](https://modrinth.com/mod/crops-love-rain) | Crops, saplings, bamboo and sugar cane grow faster when it rains. | Server only |
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |
@@ -1054,6 +1064,20 @@ here for a full list)
 other suggestions, please let us know. We'll have a bug report page soon 
 (hopefully).
 
+### Tax' Village Architect
+Places to find. Server and players. https://www.curseforge.com/projects/914001
+
+*Bigger vanilla villages with multi-story houses, a cherry grove village and new outposts*
+
+Hosted on CurseForge: https://www.curseforge.com/projects/914001
+
+### Village Architect: Modded Biomes
+Places to find. Server and players. https://www.curseforge.com/projects/1819568
+
+*Lets Tax' villages keep spawning in modded biomes*
+
+Hosted on CurseForge: https://www.curseforge.com/projects/1819568
+
 ### Explorify
 Places to find. Server only. https://modrinth.com/mod/explorify
 
@@ -1075,6 +1099,196 @@ Fabric mod version requires **Fabric API**!
 If you want a config, install **Cristel Lib**. The mod is otherwise configurable using a datapack.
 
 This mod is still in development and new versions may differ. I may make any changes, including the removal of structures. While Minecraft can handle this and updating the mod will not corrupt your world, it's still best to make backups.
+
+### ATi Structures
+Places to find. Server and players. https://modrinth.com/mod/ati-structures-fabricforge
+
+*Custom vanilla dungeons and structures for both Fabric and Forge*
+
+---
+
+**ATi Structures** adds **56 handcrafted fantasy and medieval structures** to your Minecraft world.  
+These structures can appear both **above and below ground**, all built using 
+*vanilla features only*
+
+**no custom blocks or entities included**! (FEEL FREE TO ADD TO ANY MODPACK)
+
+----- _THIS VERSION INCLUDES CUSTOM ITEMS AND MODIFIED MOBS_ -----
+
+---
+
+- 🆕 7 new structures
+- 🌍 Added **Terralith** compatibility + other terrain mod support
+- 🛠 Major changes to structure generation *(no more floaters!)*
+- ⚖ Improved structure distribution for better world spawn
+- 🎁 Rebalanced loot tables
+
+---
+
+A new series of mods is currently in development.  
+An updated version of the Vanilla Edition is planned, but not the priority right now.
+
+---
+
+- ✅ Fully compatible with **Terralith**
+- ✅ Fully compatible with **Geophilic**
+- ✅ Fully compatible with **JJ Thunder to the Max**
+- ✅ Fully compatible with **William Wythers’ Overhauled Overworld**
+- ✅ Fully compatible with **William Wythers' Expanded Ecosphere**
+- ✅ Fully compatible with **Biomes O' Plenty**
+- ✅ Fully compatible with **Oh The Biomes We've Gone**
+
+---
+
+### Epic Structures: Dungeons
+Places to find. Server and players. https://modrinth.com/mod/epic-structures-dungeons
+
+*Adds dungeons of various rarities and sizes*
+
+---
+
+This mod adds and improves minecraft dungeons with ones varying in rarity and size filled with vanilla special items and mobs. All built using vanilla features only, meaning no custom blocks or entities included. 
+(FEEL FREE TO ADD TO ANY MODPACK) 
+
+**Recommended mods to help with lag:**
+- Enhanced Block Entities
+- ImmediatelyFast
+- Sodium
+- Entity Culling
+- FerriteCore
+- Chunky
+
+✅ Plains dungeon
+
+✅ Desert dungeon
+
+✅ Snowy dungeon
+
+**LIST OF MODS THAT ARE WORK IN PROGRESS:**
+
+✅ Epic Villages
+
+✅ Epic Witch huts
+
+✅ Epic Dungeons
+
+✅ Epic Igloos 
+
+🟨 Epic Jungle Temples (COMING SOON)
+
+---
+
+✅ EVERYTHING
+
+### Epic Structures: Jungle Temples
+Places to find. Server and players. https://modrinth.com/mod/epic-structures-jungle-temples
+
+*Adds sprawling Jungle Temples to your world*
+
+---
+
+This mod adds Jungle temples inspired by Aztec, Mayan, Inca, and South Asian civilizations, varying in rarity and size. All built using vanilla features only, meaning no custom blocks or entities included.
+
+(FEEL FREE TO ADD TO ANY MODPACK) 
+
+---
+
+🆕 Better world blending and more variation is planned
+
+---
+
+**LIST OF MODS THAT ARE WORK IN PROGRESS:**
+
+🟨 More Epic Villages
+
+---
+
+✅ EVERYTHING
+
+)
+
+### Epic Structures: Witch Huts
+Places to find. Server and players. https://modrinth.com/mod/epic-structures-witch-huts
+
+*Replaces Witch Huts and makes them beautiful*
+
+---
+
+This mod adds new versions of minecraft witch huts, consisting of mysterious castles and towers based on medieval architecture. All built using vanilla features only, meaning no custom blocks or entities included.
+(FEEL FREE TO ADD TO ANY MODPACK) 
+
+Recommended mods to help with lag:
+Enhanced Block Entities
+ImmediatelyFast
+Sodium
+Entity Culling
+FerriteCore
+Chunky
+
+---
+
+🆕 Better world blending and more variation is planned
+
+---
+
+LIST OF MODS THAT ARE WORK IN PROGRESS:
+
+✅ Epic Villages
+
+✅ Epic Witch huts
+
+✅ Epic Dungeons
+
+✅ Epic Igloos 
+
+🟨 Epic Jungle Temples
+
+---
+
+- ✅ Fully compatible with **Terralith**
+- ✅ Fully compatible with **Regions Unexplored**
+- ✅ Fully compatible with **Tectonic**
+- ✅ Fully compatible with **Oh the Biomes We've Gone**
+- ✅ Fully compatible with **Biomes O' Plenty**
+- ✅ Fully compatible with **Geophilic**
+- ✅ Fully compatible with **William Wythers’ Overhauled Overworld **
+- ✅ Fully compatible with **William Wythers’ Expanded Ecosphere**
+
+---
+
+### Epic Structures: Igloo
+Places to find. Server and players. https://modrinth.com/mod/epic-structures-igloo
+
+*Adds cozy Igloos of various sizes with a random underground piece under the large ones.*
+
+---
+
+---
+
+This mod adds (/locate strcture epic:large/small_igloo) and improves minecraft igloos with ones varying in size with few vanilla special items and mobs. All built using vanilla features only, meaning no custom blocks or entities included.(FEEL FREE TO ADD TO ANY MODPACK)
+
+What’s included:
+• 5 large igloos
+• 7 small igloos
+• 9 underground structure pieces hidden beneath the larger Igloos
+
+**LIST OF MODS THAT ARE WORK IN PROGRESS:**
+
+✅ Epic Villages
+
+✅ Epic Witch huts
+
+✅ Epic Dungeons
+
+🟨 Epic Jungle Temples (COMING SOON)
+
+✅ Epic Igloos 
+
+---
+
+✅ EVERYTHING
+
+)
 
 ### Exposure
 Exploring. Server and players. https://modrinth.com/mod/exposure
@@ -1771,6 +1985,108 @@ This is useful if you have a book that has enchantments for different types of i
 Supports Tax free levels.
 
 This mod is for Fabric. A port to Forge is not planned.
+
+### Potion Combiner
+Quality of life. Server and players. https://modrinth.com/mod/potion-combiner
+
+*Now you can combine several potions into one, merging all their effects into a single brew.*
+
+Potion Combiner adds a new table capable of mixing up to three potions into a single bottle, combining and unifying all their effects to create much more powerful concoctions.With this mod, you can combine any type of potion, both normal and splash, and merge their effects into a single bottle. To do this, a new table called Potion Blending Combiner is introduced, a special block created to mix different potions in a simple and intuitive way.The table is constructed by surrounding a potion table with blocks placed in a ‘U’ shape, as shown in the image. Once in place, the table will react visually to the ingredients: its colour will change depending on the potion you add, indicating which effects you are about to merge.The system allows you to mix up to 3 potions simultaneously, combining all their effects into a single final result. It is ideal for creating advanced potions that are more efficient and have multiple uses during your adventure.
+
+Want to play with friends?Get your own Minecraft server today and enjoy endless adventures with your friends! With top performance and reliable uptime, our servers guarantee a smooth and fun gaming experience for everyone. Use code THEWIZARD for a 25% discount!
+
+### Seaworthy Boats
+Quality of life. Server and players. https://modrinth.com/mod/seaworthy-boats
+
+*⛵ Reinforce boats into faster, tougher tiers from copper to netherite, and repair them with planks at a shipyard.*
+
+Seaworthy Boats adds the ability to upgrade boats tiers via the Shipyard block, ranging from copper to netherite. Boats have health and armour now, and can be repaired. Each tier improves the amount of armour, and the speed of the boat.
+
+The speed and armour of each tier can be set to your preference via the config.
+
+&nbsp;&nbsp;&nbsp;All available config options:
+Show Spoiler
+disablePlayerBoatDamage&nbsp;&nbsp;default true
+Whether a player's own hits deal no damage to boats. Mobs and other sources still damage boats.
+
+crouchRightClickPicksUpBoats&nbsp;&nbsp;default true
+Whether crouching and right-clicking a boat with an empty hand picks it up.
+
+crouchHitPicksUpBoats&nbsp;&nbsp;default false
+Whether crouching and hitting a boat with an empty hand picks it up. Enabled by default when Move Boats is installed, which uses crouch right-click itself.
+
+showBoatHealthBar&nbsp;&nbsp;default true
+Whether to show the boat's health as a row of hearts on the HUD while riding it, like a horse's health. Hides the hunger bar while in a boat, the same way vanilla mounts do.
+
+boatMaxHealth&nbsp;&nbsp;default 20, min 1, max 1000
+The amount of health a boat has before it breaks. Each point of incoming damage lowers it by one (a trident hit deals around 8). Vanilla boats break after about 4 damage.
+
+healthPerPlank&nbsp;&nbsp;default 2, min 1, max 100
+How much boat health a single plank restores when repairing at a shipyard in repair mode.
+
+shipyardRange&nbsp;&nbsp;default 4, min 1, max 16
+How close a boat must be to a shipyard block for it to be repaired or upgraded there, in blocks.
+
+shipyardInfoYOffset&nbsp;&nbsp;default 8, min 0, max 1000
+How far down from the top of the screen, in pixels, the shipyard info panel is drawn when you look at a shipyard. Increase it to move the panel below other mods' block tooltips, such as Jade or WAILA.
+
+sequentialUpgrades&nbsp;&nbsp;default true
+Whether a boat must be reinforced one tier at a time, in order: copper, gold, iron, diamond, netherite. When off, a boat can be upgraded straight to any higher tier with the matching material.
+
+materialsPerUpgrade&nbsp;&nbsp;default 8, min 1, max 64
+How many of a material it costs to reinforce a boat to its tier. Reinforce a boat at a shipyard set to upgrade mode. Netherite reinforcement costs half this amount.
+
+copperArmour&nbsp;&nbsp;default 0.07, min 0, max 1.0
+How much incoming damage a copper-reinforced boat ignores. 0.0 is no protection, 1.0 is full immunity.
+
+goldArmour&nbsp;&nbsp;default 0.10, min 0, max 1.0
+How much incoming damage a gold-reinforced boat ignores. 0.0 is no protection, 1.0 is full immunity.
+
+ironArmour&nbsp;&nbsp;default 0.25, min 0, max 1.0
+How much incoming damage an iron-reinforced boat ignores. 0.0 is no protection, 1.0 is full immunity.
+
+diamondArmour&nbsp;&nbsp;default 0.40, min 0, max 1.0
+How much incoming damage a diamond-reinforced boat ignores. 0.0 is no protection, 1.0 is full immunity.
+
+netheriteArmour&nbsp;&nbsp;default 0.80, min 0, max 1.0
+How much incoming damage a netherite-reinforced boat ignores. 0.0 is no protection, 1.0 is full immunity.
+
+unreinforcedSpeed&nbsp;&nbsp;default 1.00, min 0.1, max 20.0
+Forward speed multiplier for a boat that is not reinforced. 1.0 is vanilla boat speed, 0.5 is half as fast.
+
+copperSpeed&nbsp;&nbsp;default 1.10, min 0.1, max 20.0
+Forward speed multiplier for a copper-reinforced boat. 1.0 is vanilla boat speed, 1.5 is fifty percent faster.
+
+goldSpeed&nbsp;&nbsp;default 1.20, min 0.1, max 20.0
+Forward speed multiplier for a gold-reinforced boat. 1.0 is vanilla boat speed, 1.5 is fifty percent faster.
+
+ironSpeed&nbsp;&nbsp;default 1.35, min 0.1, max 20.0
+Forward speed multiplier for an iron-reinforced boat. 1.0 is vanilla boat speed, 1.5 is fifty percent faster.
+
+diamondSpeed&nbsp;&nbsp;default 1.55, min 0.1, max 20.0
+Forward speed multiplier for a diamond-reinforced boat. 1.0 is vanilla boat speed, 1.5 is fifty percent faster.
+
+netheriteSpeed&nbsp;&nbsp;default 1.80, min 0.1, max 20.0
+Forward speed multiplier for a netherite-reinforced boat. 1.0 is vanilla boat speed, 1.5 is fifty percent faster.
+
+Some examples of the boats:
+
+And the shipyard block with custom overlay:
+
+The recipe for the shipyard block is as follows:
+
+You may freely use this mod in any modpack, as long as the download remains hosted within the CurseForge or Modrinth ecosystem.
+
+Serilum.com contains an overview and more information on all mods available.
+
+For issues, ideas, suggestions or anything else there is the&nbsp;Github repo. Thanks!
+
+### Beezz Craft (Extended)
+Quality of life. Server and players. https://www.curseforge.com/projects/1817202
+
+*Crafting wheel: hover an item to see what it makes, and queue crafts until you have the items*
+
+Hosted on CurseForge: https://www.curseforge.com/projects/1817202
 
 ### RightClickHarvest
 Quality of life. Server only. https://modrinth.com/mod/rightclickharvest

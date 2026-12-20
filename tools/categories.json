@@ -32,7 +32,14 @@
         "yungs-better-jungle-temples": "Better jungle temples",
         "dungeons-and-taverns": "Taverns, dungeons and other spots",
         "towns-and-towers": "Better villages, outposts and ships",
-        "explorify": "Small vanilla style structures"
+        "tax-village-architect": "Bigger vanilla villages with multi-story houses, a cherry grove village and new outposts",
+        "village-architect-modded-biomes": "Lets Tax' villages keep spawning in modded biomes",
+        "explorify": "Small vanilla style structures",
+        "ati-structures-fabricforge": "56 castles, keeps, towers, ruins and dungeons, with richer loot and themed mobs",
+        "epic-structures-dungeons": "Plains, sand and ice dungeons in three sizes, and obelisks",
+        "epic-structures-jungle-temples": "Big rare jungle temples and temple ruins",
+        "epic-structures-witch-huts": "Nicer witch huts in swamps",
+        "epic-structures-igloo": "Cozy igloos, the large ones with a room underground"
       }
     },
     {
@@ -56,6 +63,9 @@
         "easy-anvils": "No \"Too Expensive!\", repairs don't get pricier each time, and items stay in the anvil",
         "easy-magic": "Items stay in the enchanting table, cheap re-rolls, and see every enchantment before you pick",
         "grind-enchantments": "Move enchantments from an item onto a book with a grindstone",
+        "potion-combiner": "A table that mixes up to three potions into one bottle with all their effects",
+        "seaworthy-boats": "Boats get health, and a shipyard block repairs them and reinforces them from copper to netherite for more speed and armour",
+        "beezz-craft-extended": "Crafting wheel: hover an item to see what it makes, and queue crafts until you have the items",
         "rightclickharvest": "Right click crops to harvest and replant",
         "crops-love-rain": "Crops, saplings, bamboo and sugar cane grow faster when it rains.",
         "tree-harvester": "Crouch and chop one log to fell the whole tree",

@@ -1,4 +1,4 @@
-# vinland modpack 1.6.0
+# vinland modpack 1.7.0
 
 | Mod | What it does | Installed on |
 |---|---|---|
@@ -21,7 +21,14 @@
 | [YUNG's Better Jungle Temples](https://modrinth.com/mod/yungs-better-jungle-temples) | Better jungle temples | Server only |
 | [Dungeons and Taverns](https://modrinth.com/mod/dungeons-and-taverns) | Taverns, dungeons and other spots | Server and players |
 | [Towns and Towers](https://modrinth.com/mod/towns-and-towers) | Better villages, outposts and ships | Server only |
+| [Tax' Village Architect](https://www.curseforge.com/projects/914001) | Bigger vanilla villages with multi-story houses, a cherry grove village and new outposts | Server and players |
+| [Village Architect: Modded Biomes](https://www.curseforge.com/projects/1819568) | Lets Tax' villages keep spawning in modded biomes | Server and players |
 | [Explorify](https://modrinth.com/mod/explorify) | Small vanilla style structures | Server only |
+| [ATi Structures](https://modrinth.com/mod/ati-structures-fabricforge) | 56 castles, keeps, towers, ruins and dungeons, with richer loot and themed mobs | Server and players |
+| [Epic Structures: Dungeons](https://modrinth.com/mod/epic-structures-dungeons) | Plains, sand and ice dungeons in three sizes, and obelisks | Server and players |
+| [Epic Structures: Jungle Temples](https://modrinth.com/mod/epic-structures-jungle-temples) | Big rare jungle temples and temple ruins | Server and players |
+| [Epic Structures: Witch Huts](https://modrinth.com/mod/epic-structures-witch-huts) | Nicer witch huts in swamps | Server and players |
+| [Epic Structures: Igloo](https://modrinth.com/mod/epic-structures-igloo) | Cozy igloos, the large ones with a room underground | Server and players |
 | **📷 Exploring** | | |
 | [Exposure](https://modrinth.com/mod/exposure) | Film camera: take, develop and print photos | Server and players |
 | [Waystones](https://modrinth.com/mod/waystones) | Teleport between waystones you have found | Server and players |
@@ -35,6 +42,9 @@
 | [Easy Anvils](https://modrinth.com/mod/easy-anvils) | No "Too Expensive!", repairs don't get pricier each time, and items stay in the anvil | Server and players |
 | [Easy Magic](https://modrinth.com/mod/easy-magic) | Items stay in the enchanting table, cheap re-rolls, and see every enchantment before you pick | Server and players |
 | [Grind enchantments](https://modrinth.com/mod/grind-enchantments) | Move enchantments from an item onto a book with a grindstone | Server and players |
+| [Potion Combiner](https://modrinth.com/mod/potion-combiner) | A table that mixes up to three potions into one bottle with all their effects | Server and players |
+| [Seaworthy Boats](https://modrinth.com/mod/seaworthy-boats) | Boats get health, and a shipyard block repairs them and reinforces them from copper to netherite for more speed and armour | Server and players |
+| [Beezz Craft (Extended)](https://www.curseforge.com/projects/1817202) | Crafting wheel: hover an item to see what it makes, and queue crafts until you have the items | Server and players |
 | [RightClickHarvest](https://modrinth.com/mod/rightclickharvest) | Right click crops to harvest and replant | Server only |
 | [Crops Love Rain](https://modrinth.com/mod/crops-love-rain) | Crops, saplings, bamboo and sugar cane grow faster when it rains. | Server only |
 | [Tree Harvester](https://modrinth.com/mod/tree-harvester) | Crouch and chop one log to fell the whole tree | Server only |

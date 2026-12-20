@@ -1,0 +1,13 @@
+name = "Seaworthy Boats"
+filename = "seaworthyboats-1.21.1-2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AoaYKREU/versions/tALMU0eA/seaworthyboats-1.21.1-2.1.jar"
+hash-format = "sha512"
+hash = "04eeb924d377fb68fc6ef5b63c8aae66cbe5be935eade1c3c874941a099db8734f315d681e09c98c4b5fbcf5a8749af7fdd8541b89b1995239ba36694c271d34"
+
+[update]
+[update.modrinth]
+mod-id = "AoaYKREU"
+version = "tALMU0eA"
